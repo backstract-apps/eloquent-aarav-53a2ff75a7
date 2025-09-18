@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: eloquent-aarav-53a2ff75a7-srv
+spec:
+  selector:
+    app: eloquent-aarav-53a2ff75a7
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
